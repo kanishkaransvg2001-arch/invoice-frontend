@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function InvoiceForm({ currency, onSubmit }) {
+export default function InvoiceForm({onSubmit }) {
 
   const [items, setItems] = useState([]);
   const [showModal, setShowModal] = useState(false);
